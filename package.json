@@ -1,0 +1,22 @@
+{
+  "name": "opencode-qdiv0-provider",
+  "version": "0.1.0",
+  "description": "qdiv0 model catalog provider for OpenCode V2",
+  "type": "module",
+  "exports": {
+    ".": "./server.js"
+  },
+  "files": [
+    "server.js",
+    "catalog.js",
+    "snapshot.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.4.5"
+  },
+  "license": "MIT"
+}
